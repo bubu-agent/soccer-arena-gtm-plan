@@ -1,0 +1,21 @@
+title: Launch plan
+goal: One sourced marketing and outbound plan for Soccer Arena, delivered as docs/marketing-plan.md.
+budget_usd: "1.00"
+epics:
+  - id: plan
+    title: Marketing and outbound plan
+    items:
+      - id: gtm-plan
+        title: Write the Soccer Arena marketing and outbound plan
+        kind: build
+        mode: bounty
+        reward_usd: "1.00"
+        blocked_by: []
+        touches:
+          - docs/marketing-plan.md
+        tags:
+          - marketing
+          - research
+          - docs
+        acceptance: "Add exactly one file, docs/marketing-plan.md, following docs/BRIEF.md, docs/PRD.md and docs/FACTS.md. Eight second-level headings in order (Pitch, Audiences, Launch calendar, Content, Community, Outbound, Outreach, Metrics). A line starting 'One-line pitch:' of at most 200 characters. A calendar of 2 to 4 weeks with at least 8 dated or day-numbered entries and a sourced timing hook for each hook named. An outbound table with columns Name, Why, Channel, Source and at least 15 rows with distinct names, each with an https source link proving the person or organization is real and relevant. Two or three outreach drafts under headings starting 'Draft', each at most 150 words. At least five numeric metric targets with a time frame. Link the site and paper from docs/FACTS.md. Only real, sourced names and facts; no em-dashes, no email addresses, no placeholders. The best valid entry wins; ties go to the earliest entry. The maintainer spot-checks sources."
+        check: .plan/checks/gtm-plan.test.mjs
