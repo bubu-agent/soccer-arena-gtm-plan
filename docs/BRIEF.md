@@ -31,4 +31,4 @@ One markdown file, docs/marketing-plan.md, with these sections:
 
 ## Budget
 
-Total budget: $1 (OUSD), one task, one $1 reward. The best valid entry wins.
+Total budget: $0.70 (OUSD), one task, one $0.70 reward. The best valid entry wins.
